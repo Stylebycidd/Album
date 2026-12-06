@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1230">
+  <meta name="description" content="A little digital album of memories, made with love.">
+  <title>A Little Universe of Memories</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Dancing+Script:wght@600&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="album.css">
+</head>
+<body class="locked">
+
+  <div class="sky" aria-hidden="true">
+    <div class="aurora"></div>
+    <div class="orb orb-a" data-speed="0.08"></div>
+    <div class="orb orb-b" data-speed="-0.05"></div>
+    <div class="orb orb-c" data-speed="0.03"></div>
+    <div id="particles"></div>
+  </div>
+
+  <section id="intro" class="intro" aria-labelledby="mainHeading">
+    <div class="intro-card glass">
+      <div class="constellation" aria-hidden="true"><span>✦</span><span>✧</span><span>✦</span></div>
+      <h1 id="mainHeading">A Little Universe of Memories</h1>
+      <p id="subtitle" class="lead">Some moments become memories. Some memories become forever.</p>
+      <button id="exploreBtn" class="btn" type="button">Explore Our Memories</button>
+    </div>
+  </section>
+
+  <main id="album" hidden>
+    <header class="album-head reveal">
+      <span class="star" aria-hidden="true">✦</span>
+      <h2 id="galleryHeading" tabindex="-1">Our Memories</h2>
+      <p id="galleryHint">Tap a photograph to hold it a little longer.</p>
+    </header>
+
+    <section id="gallery" class="gallery" aria-label="Photo gallery"></section>
+
+    <section class="closing reveal" aria-labelledby="closingHeading">
+      <div class="letter">
+        <span class="star" aria-hidden="true">✧</span>
+        <h2 id="closingHeading">Beyond These Moments...</h2>
+        <p id="closingSubtitle" class="closing-sub">Thank you for being a part of our journey.</p>
+        <p id="message" class="message"></p>
+        <p id="sender" class="sender"></p>
+      </div>
+    </section>
+
+    <footer>
+      <span class="heart" aria-hidden="true">♥</span>
+      <p id="footerText">Made with love, for someone who made a difference.</p>
+    </footer>
+  </main>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle" hidden>
+    <div class="lb-top">
+      <span id="lbCount" aria-live="polite"></span>
+      <button id="lbClose" class="round" type="button" aria-label="Close photo">✕</button>
+    </div>
+    <figure id="lbFigure">
+      <div class="lb-stage">
+        <img id="lbImage" alt="">
+        <p id="lbMissing" class="lb-missing" hidden></p>
+      </div>
+      <figcaption>
+        <h3 id="lbTitle"></h3>
+        <p id="lbCaption"></p>
+      </figcaption>
+    </figure>
+    <div class="lb-nav">
+      <button id="lbPrev" class="round" type="button" aria-label="Previous memory">‹</button>
+      <button id="lbNext" class="round" type="button" aria-label="Next memory">›</button>
+    </div>
+  </div>
+
+  <noscript><p class="noscript">Please enable JavaScript to open this album.</p></noscript>
+  <script src="album.js"></script>
+</body>
+</html>
